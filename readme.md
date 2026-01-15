@@ -35,6 +35,7 @@ This project is built step by step following a realistic backend evolution path:
 
 ## 🏗️ Architecture
 job-scheduler/
+
 ├── main.py # FastAPI app & startup
 
 ├── api.py # HTTP routes
