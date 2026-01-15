@@ -36,12 +36,19 @@ This project is built step by step following a realistic backend evolution path:
 ## 🏗️ Architecture
 job-scheduler/
 ├── main.py # FastAPI app & startup
+
 ├── api.py # HTTP routes
+
 ├── models.py # Job & JobStatus models
+
 ├── store.py # Job storage abstraction
+
 ├── scheduler.py # Scheduling loop
+
 ├── executor.py # Job execution logic
+
 ├── tests/ # Pytest test suite
+
 
 
 ### Design Principles
