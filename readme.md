@@ -78,34 +78,20 @@ Each job includes:
 ## 🌐 API Endpoints
 
 ### Create Job
-**POST** `/jobs`
+POST /jobs`
 
-Example request body:
-
-```json
-{
-  "id": 1,
-  "status": "scheduled",
-  "run_at": "2026-01-15T18:00:00Z",
-  "interval": 60,
-  "payload": {
-    "task": "send_email"
-  }
-}
-
-Get Job
-
+### Get Job
 GET /jobs/{job_id}
 
-Delete Job
-
+### Delete Job
 DELETE /jobs/{job_id}
 
-API Docs
+## API Docs
 
 Swagger UI available at:
 http://127.0.0.1:8000/docs
 
+--- 
 
 ## 🧪 Testing
 
